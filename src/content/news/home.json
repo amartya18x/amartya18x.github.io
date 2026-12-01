@@ -10,7 +10,7 @@
     },
     {
       "date": "2026-10-07T00:00:00Z",
-      "html": "Our paper <a href=\"https://arxiv.org/abs/2611.12419\">Optimal Rates for Adaptive Private k-PCA</a> was accepted at <a href=\"https://neurips.cc/\">NeurIPS 2026</a> as a spotlight. Our paper on private question answering without private training was accepted at <a href=\"https://beyond-private-training.ai.studio/\">InfPriv: The New Landscape of AI Privacy</a>, a workshop at NeurIPS 2026."
+      "html": "Our paper <a href=\"https://arxiv.org/abs/2611.12419\">Optimal Rates for Adaptive Private k-PCA</a> was accepted at <a href=\"https://neurips.cc/\">NeurIPS 2026</a> as a spotlight. Our paper <a href=\"#sanyal-private-question-answering-2026\">Private Question Answering without Private Training</a> was accepted at <a href=\"https://beyond-private-training.ai.studio/\">InfPriv: The New Landscape of AI Privacy</a>, a workshop at NeurIPS 2026."
     },
     {
       "date": "2026-10-05T00:00:00Z",
@@ -18,7 +18,7 @@
     },
     {
       "date": "2026-09-04T00:00:00Z",
-      "html": "Our paper <a href=\"https://arxiv.org/abs/2508.15374\">Fairness for the People, by the People: Minority Collective Action</a> was accepted at <a href=\"https://eaamo.org/\">EAAMO 2026</a>."
+      "html": "Our paper <a href=\"https://arxiv.org/abs/2508.15374\">Minority Collective Action for User-Side Fairness</a> was accepted at <a href=\"https://eaamo.org/\">EAAMO 2026</a>."
     },
     {
       "date": "2026-08-01T00:00:00Z",
@@ -34,7 +34,7 @@
     },
     {
       "date": "2026-04-02T00:00:00Z",
-      "html": "Three papers were accepted at <a href=\"https://tpdp.journalprivacyconfidentiality.org/\">TPDP 2026</a>: <a href=\"https://arxiv.org/abs/2603.03172\">Less Noise, Same Certificate: Retain Sensitivity for Unlearning</a>, <a href=\"https://arxiv.org/abs/2602.10820\">Adaptive Sampling for Private Worst-Case Group Optimization</a>, and <a href=\"https://arxiv.org/abs/2601.21719\">LoRA and Privacy: When Random Projections Help (and When They Don&apos;t)</a>."
+      "html": "Three papers were accepted at <a href=\"https://tpdp.journalprivacyconfidentiality.org/\">TPDP 2026</a>: <a href=\"https://arxiv.org/abs/2603.03172\">Less Noise, Same Certificate: Retain Sensitivity for Unlearning</a>, <a href=\"https://arxiv.org/abs/2602.10820\">Adaptive Sampling and Clipping for Private Worst-Case Group Optimization</a>, and <a href=\"https://arxiv.org/abs/2601.21719\">LoRA and Privacy: When Random Projections Help (and When They Don&apos;t)</a>."
     },
     {
       "date": "2026-02-23T00:01:00Z",

@@ -367,8 +367,15 @@ p {
 }
 
 .pub-title {
+  color: #08665b;
+  font-weight: 700;
   font-size: 1rem;
   line-height: 1.4;
+}
+
+.pub-title--preprint {
+  color: #675f59;
+  font-weight: 500;
 }
 
 .pub-authors {

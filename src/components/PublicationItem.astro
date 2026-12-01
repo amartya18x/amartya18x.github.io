@@ -1,6 +1,6 @@
 ---
 import { formatConference, plainText } from '../lib/publications';
-const { entry } = Astro.props;
+const { entry, id } = Astro.props;
 const links = [
   entry.arxiv ? { label: 'arXiv', url: entry.arxiv } : null,
   entry.paper ? { label: 'Paper', url: entry.paper } : null,
@@ -11,12 +11,12 @@ const links = [
   { label: 'BibTeX', url: `/citations/${entry.key}.bib` },
 ].filter(Boolean);
 ---
-<li class="pub-item" data-topics={JSON.stringify(entry.topics)} data-search={plainText(`${entry.title} ${entry.author}`).toLowerCase()}>
+<li id={id} class="pub-item" data-topics={JSON.stringify(entry.topics)} data-search={plainText(`${entry.title} ${entry.author}`).toLowerCase()}>
   <div class="pub-head">
     <span class="pub-conference" set:html={formatConference(entry)} />
     <span class="pub-year">{entry.year}</span>
   </div>
-  <strong class="pub-title">{entry.title}</strong>
+  <strong class:list={['pub-title', { 'pub-title--preprint': entry.shortvenue === 'Preprint' }]}>{entry.title}</strong>
   <div class="pub-authors" set:html={entry.author ?? ''} />
   {entry.spotlight && <span class="pub-distinction">{entry.spotlight}</span>}
   <div class="pub-links">

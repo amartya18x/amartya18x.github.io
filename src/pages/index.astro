@@ -112,7 +112,6 @@ const formatDate = (date, day = false) => new Intl.DateTimeFormat('en-US', { mon
       <li><a href="https://johannaduengler.github.io/">Johanna Düngler</a> (DDSA PhD fellow; Co-advised with <a href="https://rasmuspagh.net/">Prof. Rasmus Pagh</a>)</li>
       <li><a href="https://maxcl.co.uk/">Max Cairney-Leeming</a> (ELLIS PhD student; Co-advised with <a href="https://cvml.ista.ac.at/">Prof. Christoph H. Lampert</a>)</li>
       <li><a href="https://www.goel.ai/">Anmol Goel</a> (ELLIS PhD Student; Co-advised with <a href="https://www.informatik.tu-darmstadt.de/ukp/ukp_home/head_ukp/index.en.jsp">Prof. Iryna Gurevych</a>)</li>
-      <li><a href="https://beomri.github.io/">Omri Ben-Dov</a> (PhD Student; Co-advised with <a href="https://samirasamadi.com/">Dr. Samira Samadi</a>)</li>
       <li><a href="https://yaxihu.github.io/">Yaxi Hu</a> (PhD Student; Advised by <a href="https://is.mpg.de/~bs/">Prof. Bernhard Schölkopf</a> and <a href="https://sml.inf.ethz.ch/group/fannyy/">Prof. Fanny Yang</a>)</li>
     </ul>
     <h3>Senior Researchers and Postdocs</h3>
@@ -120,6 +119,10 @@ const formatDate = (date, day = false) => new Intl.DateTimeFormat('en-US', { mon
       <li><a href="https://www.vikrantsinghal.com/">Vikrant Singhal</a> (Fixed Term Assistant Professor)</li>
       <li><a href="https://prathameshd.com/">Prathamesh Dharangutte</a> (Postdoc)</li>
       <li><a href="https://christianlebeda.github.io/">Christian Janos Lebeda</a> (Carlsberg Reintegration Fellow; Postdoc)</li>
+    </ul>
+    <h3>Alumni</h3>
+    <ul class="list">
+      <li><a href="https://beomri.github.io/">Omri Ben-Dov</a> (former PhD student, co-advised with <a href="https://samirasamadi.com/">Samira Samadi</a>, now a postdoctoral researcher at Saarland University)</li>
     </ul>
     <h3>Former Visiting Researchers</h3>
     <ul class="list">
@@ -161,7 +164,7 @@ const formatDate = (date, day = false) => new Intl.DateTimeFormat('en-US', { mon
       <div class="pub-years">
         {publicationYears.map((year, index) => <details class="pub-year-group" open={index < 2} data-default-open={index < 2 ? 'true' : 'false'}>
           <summary><span>{year}</span><span class="year-count">{publications.filter((entry) => entry.year === year).length} papers</span></summary>
-          <ul class="pub-list">{publications.filter((entry) => entry.year === year).map((entry) => <PublicationItem entry={entry} />)}</ul>
+          <ul class="pub-list">{publications.filter((entry) => entry.year === year).map((entry) => <PublicationItem entry={entry} id={entry.key} />)}</ul>
         </details>)}
       </div>
     </div>
@@ -180,6 +183,7 @@ const formatDate = (date, day = false) => new Intl.DateTimeFormat('en-US', { mon
     <h3>University of Copenhagen · 2026–27</h3>
     <ul class="list">
       <li><a href="https://kurser.ku.dk/course/NDAK26000U/2026-2027">Privacy in Machine Learning (PriMaL)</a> — Course coordinator; Block 1. Differential privacy, privacy attacks, and federated learning.</li>
+      <li><a href="https://kurser.ku.dk/course/ndak26002u/2026-2027">Robustness in Machine Learning (RoMaL)</a> — Lecturer and course coordinator, Block 3.</li>
       <li><a href="https://kurser.ku.dk/course/ndak22001u">Machine Learning B</a> — Lecturer with Yevgeny Seldin and Nirupam Gupta; Block 4.</li>
     </ul>
     <h3>Previous Teaching</h3>

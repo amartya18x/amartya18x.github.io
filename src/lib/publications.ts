@@ -4,6 +4,10 @@ import bibRaw from '../content/publications.bib?raw';
 export const topics = ['Privacy', 'Unlearning', 'Robustness', 'Learning Theory', 'LLMs', 'ML and Society'];
 
 const topicByKey: Record<string, string[]> = {
+  'sanyal-private-question-answering-2026': ['Privacy', 'LLMs'],
+  'sanyal-unlearning-features-2026': ['Unlearning', 'Robustness'],
+  'sanyal-private-halfspaces-2026': ['Privacy', 'Learning Theory'],
+  'sanyal-private-pac-bounds-2026': ['Privacy', 'Learning Theory'],
   'sanyal-adaptive-private-pca-2026': ['Privacy', 'Learning Theory'],
   'sanyal-littlestone-2026': ['Privacy', 'Learning Theory'],
   'sanyal-minority-collective-2026': ['ML and Society'],
