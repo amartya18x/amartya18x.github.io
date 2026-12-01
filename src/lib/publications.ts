@@ -4,6 +4,7 @@ import bibRaw from '../content/publications.bib?raw';
 export const topics = ['Privacy', 'Unlearning', 'Robustness', 'Learning Theory', 'LLMs', 'ML and Society'];
 
 const topicByKey: Record<string, string[]> = {
+  'sanyal-adaptive-private-pca-2026': ['Privacy', 'Learning Theory'],
   'sanyal-littlestone-2026': ['Privacy', 'Learning Theory'],
   'sanyal-minority-collective-2026': ['ML and Society'],
   'sanyal-forget-only-2026': ['Unlearning', 'Learning Theory'],

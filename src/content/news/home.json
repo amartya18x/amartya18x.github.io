@@ -10,7 +10,7 @@
     },
     {
       "date": "2026-10-07T00:00:00Z",
-      "html": "Our paper <a href=\"https://johannaduengler.github.io/optimal_rates_for_adaptive_private_k-PCA.pdf\">Optimal Rates for Adaptive Private k-PCA</a> was accepted at <a href=\"https://neurips.cc/\">NeurIPS 2026</a> as a spotlight. Our paper on private question answering without private training was accepted at <a href=\"https://beyond-private-training.ai.studio/\">InfPriv: The New Landscape of AI Privacy</a>, a workshop at NeurIPS 2026."
+      "html": "Our paper <a href=\"https://arxiv.org/abs/2611.12419\">Optimal Rates for Adaptive Private k-PCA</a> was accepted at <a href=\"https://neurips.cc/\">NeurIPS 2026</a> as a spotlight. Our paper on private question answering without private training was accepted at <a href=\"https://beyond-private-training.ai.studio/\">InfPriv: The New Landscape of AI Privacy</a>, a workshop at NeurIPS 2026."
     },
     {
       "date": "2026-10-05T00:00:00Z",
